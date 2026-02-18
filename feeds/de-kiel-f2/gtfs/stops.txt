@@ -1,0 +1,4 @@
+stop_id,stop_name,stop_lat,stop_lon
+REVN,Reventlou,54.3330034,10.1527966
+DIET,Dietrichsdorf,54.330634,10.1725547
+WELL,Wellingdorf,54.330634,10.1725547
